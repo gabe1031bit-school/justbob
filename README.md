@@ -36,6 +36,56 @@ To deploy, just use the command `firebase deploy`. That's it. Enjoy **Just Bob**
 
 --
 
+## install using npm (locally. thanks reviewer.)
+
+### 1 Clone the repository.
+Type in this command: `git clone https://github.com/gabe1031bit-school/justbob` into your OS's native terminal.
+
+### 2 Navigate to the folder to where it cloned into.
+Type in this command: `cd justbob` for any operating system.
+
+### 3 Initialize NPM.
+Type in this command `npm init -y`. This will create a `package.json`.
+
+### 4 Install VITE, if you haven't already...
+Type in this command. `npm install -D vite`.
+
+### 5 Configure NPM.
+Use this command `npm pkg set scripts.dev="vite"`.
+
+### 6 Start JUSTBOB!
+
+Use this command. `npm run dev`. You will see `VITE ready Local: http://localhost:5173/` or a different port, if it is successful.
+That's it. Enjoy my project.
+
+
 ## background info :)
 
-coming soon rq, fixing bugs rn
+just bob... i have no words to say other than really, really hard to keep alive. he was about medium hardness to code, it's a bit janky, but i'm planning to _not_ fix it. it's good for me, and it gives off a really good vibe. the most difficult part of coding justbob is the wait mechanism and how to implement `while (true)` without it completely breaking your browser!! the second most hardest thing is coding the hunger, the happy, and the sad timers... like look at this!!
+
+    let bobState = 1;
+
+    startBob();
+    await wait(2000);
+    bobNormal();
+    while(true) {
+        if (bobState === 1) {
+            await wait(50000);
+            bobSad();
+        } else if (bobState === -1){
+            bobNormal();
+            await wait(100)
+        } else {
+            bobHungry(); 
+        }
+        await wait(11000)
+
+        
+    }
+
+a monstrosity, ish. i tried my best with this project and I really, **_really_** hope you enjoy this project. thank you SO much for reading, it makes my day :P.
+
+## a note to the reviewer :P
+
+thank you for the awesome feedback all the time!! keep it coming! (if it actually needs fixes) i really hope you have a great day. :)
+
